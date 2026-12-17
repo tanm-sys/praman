@@ -1,3 +1,9 @@
+![Praman · Tools for tracing grant funds](./docs/assets/readme-masthead.svg)
+
+A project that models grant flows and helps flag records for human review. The checks, repository layout, and run instructions are below.
+
+---
+
 # Praman AI Transparency Platform
 
 Praman is a transparency and anti-fraud platform for the Department of Social Justice and Empowerment (DoSJE) and the Ministry of Social Justice and Empowerment (MoSJE). It tracks grant funds from release to ground-level use, verifies inspections with live evidence, and flags fraud before payouts repeat.
